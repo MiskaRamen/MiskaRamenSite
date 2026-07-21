@@ -26,10 +26,10 @@ export const checkIsLocationOpen = (id: string): boolean => {
     }
 
     if (id === 'mala-strana') {
-        if (day === 'Mon') {
-            return time >= '11:00' && time <= '20:30';
-        } else {
+        if (day === 'Sat' || day === 'Sun') {
             return time >= '11:00' && time <= '21:30';
+        } else {
+            return time >= '11:00' && time <= '22:00';
         }
     }
 
@@ -65,11 +65,11 @@ const LOCATIONS: Omit<Location, 'isOpen'>[] = [
         phone: '+420 608 605 185',
         imageSrc: '/mala-strana/mala-strana_outdoor.jpg',
         workingHours: {
-            mon: '11:00 - 20:30',
-            tue: '11:00 - 21:30',
-            wed: '11:00 - 21:30',
-            thu: '11:00 - 21:30',
-            fri: '11:00 - 21:30',
+            mon: '11:00 - 22:00',
+            tue: '11:00 - 22:00',
+            wed: '11:00 - 22:00',
+            thu: '11:00 - 22:00',
+            fri: '11:00 - 22:00',
             sat: '11:00 - 21:30',
             sun: '11:00 - 21:30',
         },
