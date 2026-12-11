@@ -176,7 +176,7 @@ export const products: Product<CategoryVinohrady>[] = [
         id: 1,
         cat: 'appetizers',
         emoji: '🫛',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/xVleOFb-EHaJFyz-SbzVibv.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031537/miska-ramen/menu/edamame.webp',
         name: 'Edamame',
         price: 89,
         desc: 'Boiled soybeans served with coarse salt',
@@ -187,7 +187,7 @@ export const products: Product<CategoryVinohrady>[] = [
         id: 2,
         cat: 'appetizers',
         emoji: '🍄',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/DHkHKLt-OCTfKLn-ZPHkJbb.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031540/miska-ramen/menu/shiitake.webp',
 
         name: 'Shiitake',
         price: 95,
@@ -199,7 +199,7 @@ export const products: Product<CategoryVinohrady>[] = [
         id: 3,
         cat: 'appetizers',
         emoji: '🥬',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/IuIfGOx-FNkeVDg-UPNJdHr.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031538/miska-ramen/menu/kimchi.webp',
 
         name: 'Kimchi',
         price: 89,
@@ -232,7 +232,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 6,
         cat: 'appetizers',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/csrbigp-GwQDGmZ-IYeImHB.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031536/miska-ramen/menu/wonton-5-pcs.webp',
         emoji: '🥟',
         name: 'Wonton 5 pcs',
         price: 129,
@@ -243,7 +243,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 7,
         cat: 'appetizers',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/ebHbjdE-UFXHTcU-yJhqGfH.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031532/miska-ramen/menu/bamboo.webp',
         emoji: '🎋',
         name: 'Bamboo',
         price: 89,
@@ -254,7 +254,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 8,
         cat: 'appetizers',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/WckfJsm-xkWoGZe-hieBaXG.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031533/miska-ramen/menu/takoyaki-6-pcs.webp',
         emoji: '🐙',
         name: 'Takoyaki 6 pcs',
         price: 179,
@@ -265,7 +265,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 9,
         cat: 'appetizers',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/OclQtsp-WdMayMJ-DIzybOD.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031530/miska-ramen/menu/spring-rolls-5-pcs.webp',
         emoji: '🌯',
         name: 'Spring Rolls 5 pcs',
         price: 68,
@@ -276,7 +276,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 10,
         cat: 'appetizers',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/mkebtIe-IKjtbJI-AHIHDFH.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031531/miska-ramen/menu/karaage.webp',
         emoji: '🍗',
         name: 'Karaage',
         price: 129,
@@ -287,7 +287,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 11,
         cat: 'appetizers',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/UreaLkI-mmIElSm-ynYjFHu.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031531/miska-ramen/menu/ebi-fry-5-pcs.webp',
         emoji: '🦐',
         name: 'Ebi Fry 5 pcs',
         price: 159,
@@ -298,7 +298,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 12,
         cat: 'appetizers',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/rZnEXTI-zbZUFpW-EmWdzMz.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031532/miska-ramen/menu/wakame.webp',
         emoji: '🥗',
         name: 'Wakame',
         price: 99,
@@ -316,7 +316,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 14,
         cat: 'hakata-tonkotsu',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/xhrNQkI-avsFCHJ-lroQagE.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031535/miska-ramen/menu/hakata-tonkotsu-pork-neck.webp',
         emoji: '🍜',
         name: 'Hakata Tonkotsu – Pork Neck',
         price: 289,
@@ -327,7 +327,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 15,
         cat: 'hakata-tonkotsu',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/SJNMCFI-DLglUbw-tyGmQKN.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031530/miska-ramen/menu/hakata-tonkotsu-pork-belly.webp',
         emoji: '🍜',
         name: 'Hakata Tonkotsu – Pork Belly',
         price: 299,
@@ -338,7 +338,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 16,
         cat: 'hakata-tonkotsu',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/kiGrjeD-WtzKsPz-GjyGhCx.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031536/miska-ramen/menu/hakata-tonkotsu-chicken.webp',
         emoji: '🍜',
         name: 'Hakata Tonkotsu – Chicken',
         price: 289,
@@ -349,7 +349,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 17,
         cat: 'hakata-tonkotsu',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/mvDdqsk-JYfPSaZ-GerHBQc.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031539/miska-ramen/menu/hakata-tonkotsu-beef.webp',
         emoji: '🍜',
         name: 'Hakata Tonkotsu – Beef',
         price: 329,
@@ -368,7 +368,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 22,
         cat: 'tan-tan-ramen',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/fgKxqBb-CrMCZbe-NrPhqeL.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031530/miska-ramen/menu/tan-tan-ramen-pork-belly.webp',
         emoji: '🌶️',
         name: 'Tan Tan Ramen – Pork Belly',
         price: 299,
@@ -379,7 +379,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 23,
         cat: 'tan-tan-ramen',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/hxksOFH-lSQaioE-NDGbzgE.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031538/miska-ramen/menu/tan-tan-ramen-chicken.webp',
         emoji: '🌶️',
         name: 'Tan Tan Ramen – Chicken',
         price: 289,
@@ -390,7 +390,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 25,
         cat: 'tan-tan-ramen',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/GdzbbFy-SLEbdWU-rItCchU.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031534/miska-ramen/menu/tan-tan-ramen-ground-meat.webp',
         emoji: '🌶️',
         name: 'Tan Tan Ramen – Ground Meat',
         price: 289,
@@ -408,7 +408,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 26,
         cat: 'kimchi-ramen',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/FkDRGWN-QHkcYkS-bnrnnmk.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031541/miska-ramen/menu/kimchi-ramen-pork-belly.webp',
         emoji: '🥬',
         name: 'Kimchi Ramen – Pork Belly',
         price: 305,
@@ -419,7 +419,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 27,
         cat: 'kimchi-ramen',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/JJDpfsl-BleIynH-xRDjxie.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031533/miska-ramen/menu/kimchi-ramen-chicken.webp',
         emoji: '🥬',
         name: 'Kimchi Ramen – Chicken',
         price: 299,
@@ -436,7 +436,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 35,
         cat: 'sapporo-miso',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/rcmAebj-JDeXkCW-ymItbMb.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031536/miska-ramen/menu/sapporo-miso-ground-meat.webp',
         emoji: '🍜',
         name: 'Sapporo Miso – Ground Meat',
         price: 299,
@@ -454,7 +454,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 36,
         cat: 'gyokotsu-beef',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/kVCsdbW-VsTpJUK-XZbHdPc.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031530/miska-ramen/menu/gyokotsu-beef-pork-neck.webp',
         emoji: '🥩',
         name: 'Gyokotsu Beef – Pork Neck',
         price: 319,
@@ -465,7 +465,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 37,
         cat: 'gyokotsu-beef',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/hukkckA-HCeIQNl-sVyoyrA.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031537/miska-ramen/menu/gyokotsu-beef-pork-belly.webp',
         emoji: '🥩',
         name: 'Gyokotsu Beef – Pork Belly',
         price: 329,
@@ -476,7 +476,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 38,
         cat: 'gyokotsu-beef',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/wIHfoXL-lcHmEFB-bGVAIHa.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031532/miska-ramen/menu/gyokotsu-beef-chicken.webp',
         emoji: '🥩',
         name: 'Gyokotsu Beef – Chicken',
         price: 319,
@@ -487,7 +487,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 39,
         cat: 'gyokotsu-beef',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/ulFGDOq-JdilJTa-lHGzNRH.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031540/miska-ramen/menu/gyokotsu-beef-beef.webp',
         emoji: '🥩',
         name: 'Gyokotsu Beef – Beef',
         price: 349,
@@ -505,7 +505,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 41,
         cat: 'tokyo-shoyu',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/BRZyneG-oeAQpAM-lEeWlyV.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031537/miska-ramen/menu/tokyo-shoyu-pork-neck.webp',
         emoji: '🍜',
         name: 'Tokyo Shoyu – Pork Neck',
         price: 289,
@@ -516,7 +516,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 42,
         cat: 'tokyo-shoyu',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/QaNMubr-aDUBbbh-hfqMHCI.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031538/miska-ramen/menu/tokyo-shoyu-pork-belly.webp',
         emoji: '🍜',
         name: 'Tokyo Shoyu – Pork Belly',
         price: 299,
@@ -527,7 +527,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 43,
         cat: 'tokyo-shoyu',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/eEqYFVz-NrBSBat-PbINsdF.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031534/miska-ramen/menu/tokyo-shoyu-chicken.webp',
         emoji: '🍜',
         name: 'Tokyo Shoyu – Chicken',
         price: 289,
@@ -538,7 +538,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 44,
         cat: 'tokyo-shoyu',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/FxcWxnH-bJtQHmy-jXfoezC.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031533/miska-ramen/menu/tokyo-shoyu-beef.webp',
         emoji: '🍜',
         name: 'Tokyo Shoyu – Beef',
         price: 329,
@@ -556,7 +556,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 46,
         cat: 'wonton-men',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/wBxBvch-JRfSVwI-mniFumO.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031535/miska-ramen/menu/wonton-men-pork-neck.webp',
         emoji: '🥟',
         name: 'Wonton Men – Pork Neck',
         price: 349,
@@ -567,7 +567,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 47,
         cat: 'wonton-men',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/GdMXXgl-BlePleC-bHKtBtI.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031534/miska-ramen/menu/wonton-men-pork-belly.webp',
         emoji: '🥟',
         name: 'Wonton Men – Pork Belly',
         price: 358,
@@ -578,7 +578,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 48,
         cat: 'wonton-men',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/GhbHkPi-RxxrtGo-JbUgKYe.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031539/miska-ramen/menu/wonton-men-chicken.webp',
         emoji: '🥟',
         name: 'Wonton Men – Chicken',
         price: 349,
@@ -589,7 +589,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 49,
         cat: 'wonton-men',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/bUaFHuQ-QaIclnc-vlqmIWC.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031534/miska-ramen/menu/wonton-men-beef.webp',
         emoji: '🥟',
         name: 'Wonton Men – Beef',
         price: 379,
@@ -604,7 +604,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 51,
         cat: 'seafood-ramen',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/ufwleew-krsOmBv-cbnUlAJ.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031542/miska-ramen/menu/seafood-ramen.webp',
         emoji: '🦞',
         name: 'Seafood Ramen',
         price: 358,
@@ -624,7 +624,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 54,
         cat: 'mazemen',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/RmMluwz-ilCJeIM-wWrutUJ.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031555/miska-ramen/menu/mazemen-ground-meat.webp',
         emoji: '🥣',
         name: 'Mazemen – Ground Meat',
         price: 289,
@@ -639,7 +639,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 55,
         cat: 'vegan-ramen',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/UgFiSJB-JiQhmGw-GuBGAKG.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031571/miska-ramen/menu/vegan-tantan-ramen.webp',
         emoji: '🌱',
         name: 'Vegan Tantan Ramen',
         price: 269,
@@ -661,7 +661,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 57,
         cat: 'vegan-ramen',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/zFLbYec-CUhDpfK-bBJfwHv.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031572/miska-ramen/menu/vegan-shoyu-ramen.webp',
         emoji: '🌱',
         name: 'Vegan Shoyu Ramen',
         price: 279,
@@ -672,7 +672,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 58,
         cat: 'vegan-ramen',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/dQAQelp-nCcGEkh-seLrnuq.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031556/miska-ramen/menu/vegan-mazemen.webp',
         emoji: '🌱',
         name: 'Vegan Mazemen',
         price: 269,
@@ -683,7 +683,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 59,
         cat: 'vegan-ramen',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/GXYLIeH-sEAiPJH-SegmjbF.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031560/miska-ramen/menu/vegan-kimchi-ramen-not-pure-vegan.webp',
         emoji: '🌿',
         name: 'Vegan Kimchi Ramen (not pure vegan)',
         price: 299,
@@ -699,7 +699,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 60,
         cat: 'curry-udon',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/Qpxeukb-krXIiuN-maDMRYO.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031541/miska-ramen/menu/curry-udon-with-beef.webp',
         emoji: '🍛',
         name: 'Curry Udon with Beef',
         price: 358,
@@ -710,7 +710,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 61,
         cat: 'curry-udon',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/tZjemIy-RfWIgHQ-HLnGfUf.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031534/miska-ramen/menu/karaage-curry-udon.webp',
         emoji: '🍛',
         name: 'Karaage Curry Udon',
         price: 318,
@@ -721,7 +721,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 62,
         cat: 'curry-udon',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/fLeDFxQ-LbSAHoJ-FtlHYJO.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031536/miska-ramen/menu/ebi-fry-curry-udon.webp',
         emoji: '🍛',
         name: 'Ebi Fry Curry Udon',
         price: 338,
@@ -732,7 +732,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 63,
         cat: 'curry-udon',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/YDlCzZq-bemUbUP-feYEonv.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031532/miska-ramen/menu/chicken-katsu-curry-udon.webp',
         emoji: '🍛',
         name: 'Chicken Katsu Curry Udon',
         price: 329,
@@ -743,7 +743,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 65,
         cat: 'curry-udon',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/BhysnJH-CYCkHHk-FEcFkRN.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031533/miska-ramen/menu/pork-katsu-curry-udon.webp',
         emoji: '🍛',
         name: 'Pork Katsu Curry Udon',
         price: 329,
@@ -759,7 +759,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 66,
         cat: 'curry-don',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/XXkkecc-flubGfF-JGmdBZW.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031530/miska-ramen/menu/curry-don-with-beef.webp',
         emoji: '🍚',
         name: 'Curry Don with Beef',
         price: 348,
@@ -770,7 +770,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 67,
         cat: 'curry-don',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/SeODWYc-ehwIBBI-JxbXecU.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031535/miska-ramen/menu/karaage-curry-don.webp',
         emoji: '🍚',
         name: 'Karaage Curry Don',
         price: 308,
@@ -781,7 +781,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 68,
         cat: 'curry-don',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/xGgJNNV-IuzwHJx-wTEjOsY.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031535/miska-ramen/menu/ebi-fry-curry-don.webp',
         emoji: '🍚',
         name: 'Ebi Fry Curry Don',
         price: 328,
@@ -792,7 +792,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 69,
         cat: 'curry-don',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/qIfORAW-bidzbWp-yRXGFQM.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031531/miska-ramen/menu/chicken-katsu-curry-don.webp',
         emoji: '🍚',
         name: 'Chicken Katsu Curry Don',
         price: 319,
@@ -819,7 +819,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 72,
         cat: 'mapo-tofu',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/ebVPedb-GUTaBns-JKWceel.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031542/miska-ramen/menu/vegan-mapo-tofu-with-rice.webp',
         emoji: '🫕',
         name: 'Vegan Mapo Tofu with Rice',
         price: 268,
@@ -830,7 +830,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 73,
         cat: 'mapo-tofu',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/FDRtTGs-HzGCDTH-GeFelzh.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031540/miska-ramen/menu/vegan-mapo-tofu-with-udon.webp',
         emoji: '🫕',
         name: 'Vegan Mapo Tofu with Udon',
         price: 278,
@@ -841,7 +841,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 74,
         cat: 'mapo-tofu',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/rKnIQMm-nacIxEb-fSzMgLe.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031530/miska-ramen/menu/mapo-tofu-with-ground-meat-rice.webp',
         emoji: '🫕',
         name: 'Mapo Tofu with Ground Meat, Rice',
         price: 328,
@@ -852,7 +852,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 75,
         cat: 'mapo-tofu',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/KKkkDsu-bHQCTeC-JbpkMzr.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031531/miska-ramen/menu/mapo-tofu-with-ground-meat-udon.webp',
         emoji: '🫕',
         name: 'Mapo Tofu with Ground Meat, Udon',
         price: 338,
@@ -893,7 +893,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 106,
         cat: 'dessert',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/BszDMDu-HCaRORn-rdgRkve.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031570/miska-ramen/menu/dorayaki.webp',
         emoji: '🍡',
         name: 'Dorayaki',
         price: 89,
@@ -904,7 +904,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 107,
         cat: 'dessert',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/hoBSVDa-OaxFewE-aqvIxqK.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031535/miska-ramen/menu/daifuku-matcha.webp',
         emoji: '🍡',
         name: 'Daifuku Matcha',
         price: 89,
@@ -915,7 +915,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 108,
         cat: 'dessert',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/bkmAHFk-MKlkbxl-cQFzlIl.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031537/miska-ramen/menu/lichi.webp',
         emoji: '🍈',
         name: 'Lichi',
         price: 89,
@@ -926,7 +926,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 109,
         cat: 'dessert',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramen/menu/dHOqIHr-iDTWYPy-HxAKkFo.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1782649882/719883170_1560387735429069_8766870482264760841_n_fir09c.jpg',
         emoji: '🍦',
         name: 'Matcha Ice Cream',
         price: 99,
@@ -978,7 +978,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 113,
         cat: 'bottled-beer',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramenmalastrana/menu/yIeJkie-ApjDmTg-ImDMpXc.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031572/miska-ramen/menu/asahi-super-dry-0-33l.webp',
         emoji: '🍺',
         name: 'Asahi Super Dry 0.33l',
         price: 89,
@@ -989,7 +989,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 114,
         cat: 'bottled-beer',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramenmalastrana/menu/hJMYmZg-PZFnCHt-GFOqnIJ.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031564/miska-ramen/menu/sapporo-0-33l.webp',
         emoji: '🍺',
         name: 'Sapporo 0.33l',
         price: 95,
@@ -1011,7 +1011,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 116,
         cat: 'bottled-beer',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramenmalastrana/menu/lHTtJgZ-kTOllsQ-hXFTPJB.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031567/miska-ramen/menu/tatuv-sad-dry-cider-0-33l.webp',
         emoji: '🍺',
         name: 'Tátův Sad Dry Cider 0.33l',
         price: 95,
@@ -1026,7 +1026,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 117,
         cat: 'japanese-whisky',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramenmalastrana/menu/bBsCbGx-IHiNUyI-dJXWdYj.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031562/miska-ramen/menu/akashi-0-04l.webp',
         emoji: '🥃',
         name: 'Akashi 0.04l',
         price: 169,
@@ -1037,7 +1037,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 118,
         cat: 'japanese-whisky',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramenmalastrana/menu/MlWqmMx-HoAibFG-bdLsPfr.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031557/miska-ramen/menu/nobushi-0-04l.webp',
         emoji: '🥃',
         name: 'Nobushi 0.04l',
         price: 288,
@@ -1048,7 +1048,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 119,
         cat: 'japanese-whisky',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramenmalastrana/menu/lkSmyFS-kjoChJx-UfpybNI.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031567/miska-ramen/menu/the-barrel-0-04l.webp',
         emoji: '🥃',
         name: 'The Barrel 0.04l',
         price: 308,
@@ -1059,7 +1059,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 120,
         cat: 'japanese-whisky',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramenmalastrana/menu/IILdoWU-mTxlgCb-wfccQFB.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031555/miska-ramen/menu/the-chita-0-04l.webp',
         emoji: '🥃',
         name: 'The Chita 0.04l',
         price: 308,
@@ -1070,7 +1070,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 121,
         cat: 'japanese-whisky',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramenmalastrana/menu/oGFbGkJ-IVaeMtF-KUzaInw.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031568/miska-ramen/menu/toki-whisky-0-04l.webp',
         emoji: '🥃',
         name: 'Toki Whisky 0.04l',
         price: 288,
@@ -1081,7 +1081,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 122,
         cat: 'japanese-whisky',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramenmalastrana/menu/CwnZqQc-ADJTiLO-dFChbHF.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031549/miska-ramen/menu/hibiki-0-04l.webp',
         emoji: '🥃',
         name: 'Hibiki 0.04l',
         price: 469,
@@ -1096,7 +1096,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 123,
         cat: 'white-wine',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramenmalastrana/menu/rsEUnGZ-AuGbDgY-itzwfRh.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031569/miska-ramen/menu/white-wine-glass-0-1l.webp',
         emoji: '🍷',
         name: 'White Wine glass 0.1l',
         price: 66,
@@ -1107,7 +1107,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 124,
         cat: 'white-wine',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramenmalastrana/menu/kgHZyYQ-EQXTGrd-oGSDMKU.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031565/miska-ramen/menu/white-wine-glass-0-2l.webp',
         emoji: '🍷',
         name: 'White Wine glass 0.2l',
         price: 99,
@@ -1129,7 +1129,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 126,
         cat: 'white-wine',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramenmalastrana/menu/xJJdSox-QzbseAI-gwlhEkz.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031571/miska-ramen/menu/white-wine-bottle-0-75l.webp',
         emoji: '🍷',
         name: 'White Wine bottle 0.75l',
         price: 369,
@@ -1144,7 +1144,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 130,
         cat: 'red-wine',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramenmalastrana/menu/gUlvGuW-ShsDvwG-GitCjxx.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031564/miska-ramen/menu/red-wine-glass-0-1l.webp',
         emoji: '🍷',
         name: 'Red Wine glass 0.1l',
         price: 65,
@@ -1155,7 +1155,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 131,
         cat: 'red-wine',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramenmalastrana/menu/AbldoID-yMThDGM-wtanOok.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031544/miska-ramen/menu/red-wine-glass-0-2l.webp',
         emoji: '🍷',
         name: 'Red Wine glass 0.2l',
         price: 99,
@@ -1166,7 +1166,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 132,
         cat: 'red-wine',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramenmalastrana/menu/WvJYdku-ottaEto-XYlRfeY.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031560/miska-ramen/menu/red-wine-bottle-0-75l.webp',
         emoji: '🍷',
         name: 'Red Wine bottle 0.75l',
         price: 369,
@@ -1177,7 +1177,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 135,
         cat: 'red-wine',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramenmalastrana/menu/quDjCyA-aTvmCGe-NzphhCM.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031569/miska-ramen/menu/saga-bordeaux-lafite-france-0-75l.webp',
         emoji: '🍷',
         name: 'Saga Bordeaux LAFITE France 0.75l',
         price: 838,
@@ -1192,7 +1192,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 138,
         cat: 'sparkling-wine',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramenmalastrana/menu/PJbfubY-fgRwLkH-WDXlGLJ.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031558/miska-ramen/menu/mionetto-prosecco-italy-0-75l.webp',
         emoji: '🥂',
         name: 'Mionetto Prosecco Italy 0.75l',
         price: 588,
@@ -1207,7 +1207,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 142,
         cat: 'czech-spirits',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramenmalastrana/menu/IbVbFHO-DPvpnbD-QsgWIwa.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031555/miska-ramen/menu/zufanek-pear-brandy-0-04l.webp',
         emoji: '🥃',
         name: 'Žufánek Pear Brandy 0.04l',
         price: 95,
@@ -1218,7 +1218,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 143,
         cat: 'czech-spirits',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramenmalastrana/menu/PAevZQz-BBeIJby-LLgExoB.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031557/miska-ramen/menu/zufanek-apricot-brandy-0-04l.webp',
         emoji: '🥃',
         name: 'Žufánek Apricot Brandy 0.04l',
         price: 95,
@@ -1354,7 +1354,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 157,
         cat: 'non-alcoholic-drinks',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramenmalastrana/menu/WCLDJIo-XpIYNOR-aRnEhcY.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031560/miska-ramen/menu/ramune-melon-0-25l.webp',
         emoji: '🥤',
         name: 'Ramune Melon 0.25l',
         price: 95,
@@ -1365,7 +1365,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 158,
         cat: 'non-alcoholic-drinks',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramenmalastrana/menu/HbDvufe-eCVEsQC-AHmsaqM.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031553/miska-ramen/menu/ramune-blueberry-0-25l.webp',
         emoji: '🥤',
         name: 'Ramune Blueberry 0.25l',
         price: 95,
@@ -1380,7 +1380,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 159,
         cat: 'tea-and-coffee',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramenmalastrana/menu/mvYDVGU-dmkUYhC-VkIpCfo.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031568/miska-ramen/menu/sencha-green-tea-0-3l.webp',
         emoji: '🍵',
         name: 'Sencha Green Tea 0.3l',
         price: 95,
@@ -1413,7 +1413,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 162,
         cat: 'tea-and-coffee',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramenmalastrana/menu/RmhlDeg-Djjlmsb-HbLfVCF.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031559/miska-ramen/menu/genmaicha-tea-with-rice-0-3l.webp',
         emoji: '🍵',
         name: 'Genmaicha Tea with Rice 0.3l',
         price: 95,
@@ -1424,7 +1424,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 163,
         cat: 'tea-and-coffee',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramenmalastrana/menu/slHNCNx-YbqExNF-LemAQHl.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031570/miska-ramen/menu/espresso.webp',
         emoji: '☕',
         name: 'Espresso',
         price: 60,
@@ -1435,7 +1435,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 165,
         cat: 'tea-and-coffee',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramenmalastrana/menu/zEnvsxD-JhKUVJA-GGDQOie.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031573/miska-ramen/menu/cappuccino.webp',
         emoji: '☕',
         name: 'Cappuccino',
         price: 89,
@@ -1446,7 +1446,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 166,
         cat: 'tea-and-coffee',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramenmalastrana/menu/pDkBbDb-aeHjOdl-rMUiiDR.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031569/miska-ramen/menu/caffe-latte.webp',
         emoji: '☕',
         name: 'Caffè Latte',
         price: 89,
@@ -1520,7 +1520,7 @@ export const products: Product<CategoryVinohrady>[] = [
     {
         id: 173,
         cat: 'cocktails',
-        image: 'https://cdn-media.choiceqr.com/prod-eat-miskaramenmalastrana/menu/IuEWqeD-WJKHGGb-WnskdfE.webp',
+        image: 'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031555/miska-ramen/menu/aperol-spritz-0-4l.webp',
         emoji: '🍸',
         name: 'Aperol Spritz 0.4l',
         price: 165,

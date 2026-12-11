@@ -86,7 +86,7 @@ export function MenuComponent({ TABS, SECTIONS, products }: MenuComponentProps) 
                                             alt={product.name}
                                             src={
                                                 product.image ||
-                                                'https://cdn-media.choiceqr.com/prod-eat-miskaramenmalastrana/menu/CKOGArF-ebupuxu-ZCnKFIQ.webp'
+                                                'https://res.cloudinary.com/deiaqixyd/image/upload/v1797031546/miska-ramen/menu/menu-fallback.webp'
                                             }
                                             className="object-cover"
                                             sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
